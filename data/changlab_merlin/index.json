@@ -1,7 +1,22 @@
 {
  "machine": "changlab_merlin",
- "updated_at": "2026-11-30T00:52:06-08:00",
+ "updated_at": "2026-12-07T00:35:53-08:00",
  "weeks": [
+  {
+   "week_start": "2026-11-30",
+   "complete": true,
+   "hours": 168.0,
+   "elapsed_hours": 168.0,
+   "recorded_hours": 168.0,
+   "gpu_count": 2,
+   "gpu_hours": {
+    "jessieli": 0.0,
+    "kellycyy": 0.0,
+    "zhining": 0.0,
+    "josephsuh": 0.0,
+    "wangzhu": 0.0
+   }
+  },
   {
    "week_start": "2026-11-23",
    "complete": true,
