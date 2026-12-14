@@ -1,0 +1,194 @@
+{
+ "schema": 1,
+ "machine": "changlab_assassin",
+ "week_start": "2026-12-07",
+ "week_end": "2026-12-13",
+ "generated_at": "2026-12-14T00:40:33-08:00",
+ "complete": true,
+ "hours": 168.0,
+ "elapsed_hours": 168.0,
+ "recorded_hours": 168.0,
+ "gpu_count": 2,
+ "gpu_name": "NVIDIA RTX PRO 5000 Blackwell",
+ "gpus": [
+  {
+   "index": 0,
+   "used_hours": 30.23,
+   "avg_util": 19.6
+  },
+  {
+   "index": 1,
+   "used_hours": 42.65,
+   "avg_util": 0.8
+  }
+ ],
+ "users": [
+  {
+   "user": "jessieli",
+   "gpu_hours": 0.0,
+   "gpu_hours_by_gpu": [
+    0.0,
+    0.0
+   ],
+   "avg_util": null,
+   "idle_gpu_hours": 0.0,
+   "peak_gpu_mem_gb": 0.0,
+   "cpu_core_hours": 0.0,
+   "avg_ram_gb": 0.0,
+   "peak_ram_gb": 0.0,
+   "home_used_gb": 0.0,
+   "home_limit_gb": 500.0,
+   "hdd1_used_gb": 0.0,
+   "hdd1_limit_gb": 1024.0
+  },
+  {
+   "user": "kellycyy",
+   "gpu_hours": 0.0,
+   "gpu_hours_by_gpu": [
+    0.0,
+    0.0
+   ],
+   "avg_util": null,
+   "idle_gpu_hours": 0.0,
+   "peak_gpu_mem_gb": 0.0,
+   "cpu_core_hours": 0.0,
+   "avg_ram_gb": 0.0,
+   "peak_ram_gb": 0.0,
+   "home_used_gb": 0.0,
+   "home_limit_gb": 500.0,
+   "hdd1_used_gb": 0.0,
+   "hdd1_limit_gb": 1024.0
+  },
+  {
+   "user": "zhining",
+   "gpu_hours": 0.0,
+   "gpu_hours_by_gpu": [
+    0.0,
+    0.0
+   ],
+   "avg_util": null,
+   "idle_gpu_hours": 0.0,
+   "peak_gpu_mem_gb": 0.0,
+   "cpu_core_hours": 0.0,
+   "avg_ram_gb": 0.0,
+   "peak_ram_gb": 0.0,
+   "home_used_gb": 0.0,
+   "home_limit_gb": 500.0,
+   "hdd1_used_gb": 0.0,
+   "hdd1_limit_gb": 1024.0
+  },
+  {
+   "user": "josephsuh",
+   "gpu_hours": 0.0,
+   "gpu_hours_by_gpu": [
+    0.0,
+    0.0
+   ],
+   "avg_util": null,
+   "idle_gpu_hours": 0.0,
+   "peak_gpu_mem_gb": 0.0,
+   "cpu_core_hours": 0.0,
+   "avg_ram_gb": 0.0,
+   "peak_ram_gb": 0.0,
+   "home_used_gb": 0.0,
+   "home_limit_gb": 500.0,
+   "hdd1_used_gb": 0.0,
+   "hdd1_limit_gb": 1024.0
+  },
+  {
+   "user": "wangzhu",
+   "gpu_hours": 72.88,
+   "gpu_hours_by_gpu": [
+    30.23,
+    42.65
+   ],
+   "avg_util": 8.6,
+   "idle_gpu_hours": 40.98,
+   "peak_gpu_mem_gb": 2.6,
+   "cpu_core_hours": 182.9,
+   "avg_ram_gb": 0.8,
+   "peak_ram_gb": 5.2,
+   "home_used_gb": 0.0,
+   "home_limit_gb": 500.0,
+   "hdd1_used_gb": 11.5,
+   "hdd1_limit_gb": 1024.0
+  }
+ ],
+ "days": [
+  {
+   "date": "2026-12-07",
+   "gpu_hours": {
+    "jessieli": 0.0,
+    "kellycyy": 0.0,
+    "zhining": 0.0,
+    "josephsuh": 0.0,
+    "wangzhu": 0.0
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "gpu_hours": {
+    "jessieli": 0.0,
+    "kellycyy": 0.0,
+    "zhining": 0.0,
+    "josephsuh": 0.0,
+    "wangzhu": 0.0
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "gpu_hours": {
+    "jessieli": 0.0,
+    "kellycyy": 0.0,
+    "zhining": 0.0,
+    "josephsuh": 0.0,
+    "wangzhu": 0.0
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "gpu_hours": {
+    "jessieli": 0.0,
+    "kellycyy": 0.0,
+    "zhining": 0.0,
+    "josephsuh": 0.0,
+    "wangzhu": 0.0
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "gpu_hours": {
+    "jessieli": 0.0,
+    "kellycyy": 0.0,
+    "zhining": 0.0,
+    "josephsuh": 0.0,
+    "wangzhu": 0.0
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "gpu_hours": {
+    "jessieli": 0.0,
+    "kellycyy": 0.0,
+    "zhining": 0.0,
+    "josephsuh": 0.0,
+    "wangzhu": 40.1
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "gpu_hours": {
+    "jessieli": 0.0,
+    "kellycyy": 0.0,
+    "zhining": 0.0,
+    "josephsuh": 0.0,
+    "wangzhu": 32.78
+   }
+  }
+ ],
+ "shared": {
+  "path": "/hdd1/data",
+  "used_gb": 62.4,
+  "limit_gb": 2048.0
+ }
+}
